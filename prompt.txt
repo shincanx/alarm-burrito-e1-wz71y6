@@ -1,0 +1,6 @@
+Bounty: One Line You Say to Your Alarm Clock
+Slug: u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a
+Deadline: 2026-12-28T09:25Z
+Brief: Write the one line you say to your alarm clock when it rings and you absolutely do not want to get up — the bargaining, the snooze promises, the five-more-minutes lies. Short, specific, instantly recognizable. One line, no explanation needed. Output entry.txt UTF-8, one line, 1-160 characters.
+Concept (entry e1, title "Legally a Burrito Until 7:15"): concede to the alarm at a precise treaty time (7:15), claim blanket-burrito legal status until then, and punchline on meetings as the real enemy. Chosen manually as the strongest and most distinct from the generic snooze cluster after the draft-ranking judge was unavailable.
+Entry line: You win at 7:15. Until then I'm legally a burrito and burritos don't have meetings.
